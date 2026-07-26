@@ -50,6 +50,8 @@ button { cursor: pointer; }
 .card { border-radius: 28px; padding: 28px; box-shadow: 0 10px 28px rgba(110, 74, 88, .06); }
 .quote-card { min-height: 490px; display: flex; flex-direction: column; background: var(--card); }
 blockquote { margin: 25px 0 12px; font-size: clamp(1.28rem, 2.4vw, 1.68rem); line-height: 1.85; letter-spacing: .025em; white-space: pre-wrap; }
+.original-text { font-size: clamp(1.45rem, 2.8vw, 1.95rem); line-height: 1.95; }
+.translation { margin: -2px 0 12px; color: #806b74; font-size: .82rem; line-height: 1.65; white-space: pre-wrap; }
 .explanation { margin: 0 0 10px; color: #806b74; font-size: .88rem; line-height: 1.65; }
 .source { margin: 0; color: var(--subtle); font-size: .83rem; }
 .quote-actions { display: flex; gap: 10px; margin-top: auto; padding-top: 22px; }
@@ -69,9 +71,9 @@ input, select { width: 100%; border: 1px solid rgba(78,109,98,.2); border-radius
 .debug-toggle input { width: auto; margin: 0 5px 0 0; accent-color: var(--pink); vertical-align: middle; }
 .note-card { background: var(--peach); color: var(--peach-ink); min-height: 132px; }
 .note-card p { margin: 0; font-size: .88rem; white-space: pre-line; }
-dialog { width: min(680px, calc(100% - 28px)); max-height: min(760px, calc(100vh - 28px)); border: 0; border-radius: 28px; padding: 0; color: var(--ink); background: transparent; box-shadow: 0 18px 60px rgba(66,42,52,.28); }
+dialog { width: min(680px, calc(100% - 28px)); max-height: min(760px, calc(100dvh - 28px)); border: 0; border-radius: 28px; padding: 0; overflow: hidden; color: var(--ink); background: transparent; box-shadow: 0 18px 60px rgba(66,42,52,.28); }
 dialog::backdrop { background: rgba(62, 45, 53, .35); }
-.details-card { border-radius: 28px; padding: 24px; background: var(--card); max-height: inherit; overflow: auto; }
+.details-card { border-radius: 28px; padding: 24px; background: var(--card); max-height: min(760px, calc(100dvh - 28px)); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
 .dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--line); }
 .dialog-header h2 { margin: 0; font-size: 1.1rem; }
 .close-button { font-size: 1.5rem; line-height: 1; text-decoration: none; }

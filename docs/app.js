@@ -90,7 +90,13 @@ function chooseNext() {
 function render() {
   const record = state.current;
   if (!record) return;
-  $("quote").textContent = record["本文_日本語"];
+  const isJapaneseClassical = (record["カテゴリ"] || "").startsWith("日本古典・");
+  const quote = $("quote");
+  const translation = $("translation");
+  quote.textContent = isJapaneseClassical ? (record["原文"] || record["本文_日本語"]) : record["本文_日本語"];
+  quote.classList.toggle("original-text", isJapaneseClassical);
+  translation.hidden = !isJapaneseClassical;
+  translation.textContent = isJapaneseClassical ? `現代語訳：${record["本文_日本語"]}` : "";
   const explanation = record["かんたん解説"].trim();
   $("explanation").hidden = !explanation;
   $("explanation").textContent = explanation;

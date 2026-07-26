@@ -63,7 +63,8 @@ input, select { width: 100%; border: 1px solid rgba(78,109,98,.2); border-radius
 .filters select { font-size: .76rem; padding: 8px; }
 .primary-button { width: 100%; margin-top: 16px; border: 0; border-radius: 16px; background: var(--pink); color: #fff; padding: 14px 18px; box-shadow: 0 7px 15px rgba(215,142,158,.28); }
 .primary-button:hover, .primary-button:focus-visible { background: var(--pink-dark); }
-.debug-toggle { display: block; margin-top: 13px; color: #6f8f82; font-size: .74rem; }
+.debug-controls { margin: 18px 8px 0; text-align: right; }
+.debug-toggle { color: #6f8f82; font-size: .74rem; }
 .debug-toggle input { width: auto; margin: 0 5px 0 0; accent-color: var(--pink); vertical-align: middle; }
 .note-card { background: var(--peach); color: var(--peach-ink); min-height: 132px; }
 .note-card p { margin: 0; font-size: .88rem; white-space: pre-line; }

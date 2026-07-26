@@ -1,0 +1,39 @@
+{
+  "assetStatuses": {
+    "/index.html": {
+      "status": 200,
+      "bytes": 2650
+    },
+    "/style.css": {
+      "status": 200,
+      "bytes": 4437
+    },
+    "/app.js": {
+      "status": 200,
+      "bytes": 5604
+    },
+    "/words.json": {
+      "status": 200,
+      "bytes": 776851
+    },
+    "/assets/fonts/GenJyuuGothicX-Bold.ttf": {
+      "status": 200,
+      "bytes": 11442832
+    },
+    "/assets/fonts/GenJyuuGothicX-Light.ttf": {
+      "status": 200,
+      "bytes": 10387360
+    },
+    "/assets/fonts/SIL_Open_Font_License_1.1.txt": {
+      "status": 200,
+      "bytes": 4301
+    }
+  },
+  "recordCount": 731,
+  "firstId": "RQ0001",
+  "lastId": "RQ0731",
+  "columnsOk": true,
+  "uniqueIds": 731,
+  "allRequiredKeys": true,
+  "result": "PASS_WITH_PREEXISTING_SOURCE_GAPS"
+}

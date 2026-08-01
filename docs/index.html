@@ -10,15 +10,14 @@
 </head>
 <body>
   <main class="page-shell">
-    <header class="hero">
+    <header class="masthead">
       <p class="eyebrow">RELATIONSHIP WORDS</p>
-      <h1>今日のことば</h1>
-      <p>恋愛・パートナーシップのための、小さなことばの処方箋</p>
+      <label class="debug-toggle"><input id="debug-toggle" type="checkbox"> デバッグ機能</label>
     </header>
 
-    <section class="layout" aria-label="言葉を探す">
-      <article class="card quote-card" aria-live="polite">
-        <p class="eyebrow">TODAY'S WORD</p>
+    <section class="word-stage" aria-label="今日のことば">
+      <p class="stage-label">今日のことば</p>
+      <article class="quote-card" aria-live="polite">
         <blockquote id="quote">言葉を読み込んでいます。</blockquote>
         <p id="translation" class="translation" hidden></p>
         <p id="explanation" class="explanation" hidden></p>
@@ -28,30 +27,28 @@
           <button id="copy-button" class="text-button" type="button">コピー</button>
         </div>
       </article>
-
-      <aside class="side-column">
-        <section class="card search-card">
-          <label for="query">今日のお悩みをどうぞ</label>
-          <p class="hint">例：夫婦で話し合いができない</p>
-          <input id="query" type="search" placeholder="キーワードを入力" autocomplete="off">
-          <div id="filters" class="filters" hidden>
-            <label class="select-label" for="category">分類</label>
-            <select id="category"><option value="">すべて</option></select>
-            <label class="select-label" for="theme">テーマ</label>
-            <select id="theme"><option value="">すべて</option></select>
-          </div>
-          <button id="next-button" class="primary-button" type="button">次の言葉</button>
-        </section>
-
-        <section class="card note-card">
-          <p id="message">読み込み中です。</p>
-        </section>
-      </aside>
     </section>
 
-    <div class="debug-controls">
-      <label class="debug-toggle"><input id="debug-toggle" type="checkbox"> デバッグ機能</label>
-    </div>
+    <section class="reflection-panel" aria-label="言葉を受け取る">
+      <div class="reflection-intro">
+        <p class="eyebrow">A SMALL PROMPT</p>
+        <h1>今日のお悩みをどうぞ</h1>
+        <p>気がかりをひとこと。今のあなたに近い言葉を探します。</p>
+      </div>
+      <div class="reflection-form">
+        <label class="sr-only" for="query">今日のお悩みをどうぞ</label>
+        <p class="hint">例：夫婦で話し合いができない</p>
+        <input id="query" type="search" placeholder="キーワードを入力" autocomplete="off">
+        <div id="filters" class="filters" hidden>
+          <label class="select-label" for="category">分類</label>
+          <select id="category"><option value="">すべて</option></select>
+          <label class="select-label" for="theme">テーマ</label>
+          <select id="theme"><option value="">すべて</option></select>
+        </div>
+        <button id="next-button" class="primary-button" type="button">次の言葉を受け取る</button>
+      </div>
+      <aside class="note-card"><p id="message">読み込み中です。</p></aside>
+    </section>
   </main>
 
   <dialog id="details-dialog" aria-labelledby="details-title">

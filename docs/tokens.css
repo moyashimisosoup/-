@@ -1,0 +1,52 @@
+:root {
+  --color-paper: oklch(97% 0.012 42);
+  --color-paper-soft: oklch(94% 0.018 45);
+  --color-surface: oklch(99% 0.006 52);
+  --color-surface-mint: oklch(95% 0.025 158);
+  --color-surface-peach: oklch(95% 0.028 55);
+  --color-ink: oklch(29% 0.028 8);
+  --color-ink-soft: oklch(45% 0.026 12);
+  --color-muted: oklch(57% 0.022 12);
+  --color-rule: oklch(83% 0.018 27);
+  --color-accent: oklch(55% 0.125 15);
+  --color-accent-strong: oklch(47% 0.13 15);
+  --color-accent-ink: oklch(99% 0.006 52);
+  --color-focus: oklch(49% 0.14 255);
+  --color-disabled: oklch(72% 0.016 18);
+  --color-shadow: oklch(40% 0.03 8 / 0.12);
+  --color-overlay: oklch(28% 0.02 8 / 0.32);
+
+  --font-display: "GenJyuu Gothic X", "Yu Gothic UI", "Hiragino Sans", sans-serif;
+  --font-body: "GenJyuu Gothic X", "Yu Gothic UI", "Hiragino Sans", sans-serif;
+  --font-weight-regular: 700;
+  --font-weight-display: 700;
+
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4.5rem;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.5625rem;
+  --text-xl: 1.953rem;
+  --text-display: clamp(2rem, 4vw + 0.75rem, 3.75rem);
+  --text-quote: clamp(1.42rem, 2vw + 0.8rem, 2.1rem);
+
+  --radius-card: 1.25rem;
+  --radius-input: 0.875rem;
+  --radius-pill: 999px;
+  --rule-thin: 1px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-short: 160ms;
+  --dur-medium: 240ms;
+}

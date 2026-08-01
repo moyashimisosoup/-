@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-08-01",
+    "macrostructure": "Marquee Hero",
+    "theme": "Hum",
+    "enrichment": "none",
+    "brief": "言葉を最初の画面で大きく読ませる試作"
+  },
+  {
+    "date": "2026-08-01",
     "macrostructure": "Quote-Led",
     "theme": "Hum",
     "enrichment": "none",
